@@ -1,5 +1,12 @@
 # Programmation 2022-2024 - Home Page
 
+Voici le Wiki/synthèse de mes exercices de programmation, il faut prendre note que ce wiki ne `sera probablement incomplet`.
+mais bon je m'ennuie donc voilà.
+
+***
 
 
-![meme-Aizen](https://github.com/chamawel/Programmation-2022-2024/assets/109694118/ebb70bcd-178d-4024-9dd4-a71663b86cd2)
+
+
+
+
