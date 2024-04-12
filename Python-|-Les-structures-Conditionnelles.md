@@ -9,8 +9,8 @@ Dans cet exercice , On demande a l'utilisateur la `quantité de casseroles (INT)
 
 * Si la **quantité de casseroles** = `0` le programme se coupe.
 
-* Si la **quantité de casseroles** < `100` le **prix** vaut `50/u`
+* Si la **quantité de casseroles** < `100` le **prix** vaut `50/u`.
 
-* Si la **quantité de casseroles** < `300` le **prix** vaut `45/u`
+* Si la **quantité de casseroles** < `300` le **prix** vaut `45/u`.
 
-*
+* Si on veut plus de `300` le **prix** vaut `40/u`.
