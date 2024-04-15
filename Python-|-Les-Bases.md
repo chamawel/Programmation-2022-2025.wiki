@@ -18,7 +18,7 @@ Une Variable peut prendre pour valeur:
 * et d'autre forme plus complexes 
 
 ***
-# Convertir une Variable
+## Convertir une Variable
 
 pour convertir une variable , on viendra envelopper notre variable dans une des fonctions suivante:
 * `int()` pour convertir en **entier**.
@@ -28,7 +28,7 @@ pour convertir une variable , on viendra envelopper notre variable dans une des 
 
 ***
 
-# Afficher un Résultat
+## Afficher un Résultat
 
 Pour afficher un résultat, On utilisera la fonction print()
 
