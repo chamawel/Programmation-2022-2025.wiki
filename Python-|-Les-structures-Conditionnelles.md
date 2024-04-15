@@ -29,7 +29,19 @@ Après, on utilise un `if` pour trouver le nombre de racines.
 * Si `delta` vaut plus de `0` il y a **deux racines**
 
 ***
-
+## - Exercice 3 -
 
 ![condi-ex3](https://github.com/chamawel/Programmation-2022-2024/assets/109694118/8c31396d-fdb4-4a4b-874e-babb1bf70be4)
+
+Dans cet exercice , on demande a l'utilisateur d'**entré l'âge de trois personne**.
+
+Le but est de déterminer **qui est le plus jeune**.
+
+D'abord, on détermine si le joueur **a** est le plus petit grâce à:
+`if a < b:`
+et
+`if a < c:`
+Si c'est le cas, **a** est le premier, dans le cas contraire, il est dernier.
+
+Après on regarde `si b < c`
 
