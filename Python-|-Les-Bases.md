@@ -1,5 +1,41 @@
 # Les Bases
 
+
+***
+## Déclaré une Variable
+
+pour déclarer une variable en python voici la syntaxe à utiliser:
+
+`nom_variable = "Ma Valeur"`
+
+Une Variable peut prendre pour valeur:
+
+* un **string** (chaine de caractère) 
+* un **INT** (un nombre entier **1**)
+* un **float** (un nombre réel **1.5**)
+* un **Boolean** (Vrai / Faux , 0 / 1 )
+* une **opération mathématique**
+* et d'autre forme plus complexes 
+
+***
+# Convertir une Variable
+
+pour convertir une variable , on viendra envelopper notre variable dans une des fonctions suivante:
+* `int()` pour convertir en **entier**.
+* `float()` pour convertir en **réel**.
+* `chr()` pour convertir en **chaine de caractère**.
+  
+
+***
+
+# Afficher un Résultat
+
+Pour afficher un résultat, On utilisera la fonction print()
+
+`print("Hello World")`
+
+La valeur dans la parenthèse peut être les même valeur qu'une variable, en plus de ça on peut directement afficher un variable.
+
 ***
 
 ## - Exercice 1 -
@@ -8,7 +44,7 @@
 
 
 Dans cet exercice, on demande le prix des produits commandé et on calcul le prix de la commande.
-Les `variables `sont des `floats `pour permettre les `0.n` dans le résultat final.
+Les `variables`sont des `floats`pour permettre les `0.n` dans le résultat final.
 
 ***
 
