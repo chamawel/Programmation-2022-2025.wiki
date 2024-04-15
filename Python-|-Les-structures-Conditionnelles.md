@@ -41,7 +41,11 @@ D'abord, on détermine si le joueur **a** est le plus petit grâce à:
 `if a < b:`
 et
 `if a < c:`
-Si c'est le cas, **a** est le premier, dans le cas contraire, il est dernier.
+Si c'est le cas, **a** est le premier.
 
-Après on regarde `si b < c`
+Dans le cas contraire, **c** est le premier.
+
+Après on regarde `si b < c` si c'est le cas alors **b** est le premier.
+
+Dans le cas contraire **c** est le premier
 
