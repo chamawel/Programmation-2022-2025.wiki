@@ -1,6 +1,41 @@
 # Les structures Conditionnelles
 
 ***
+## La syntaxe d'une structure conditionnelle
+
+une structure conditionnelle est un ensemble de `if` de `elif` **suivi de condition**,
+
+celle-ci peut se terminer par un `else` ou non.
+
+![exemple-if](https://github.com/chamawel/Programmation-2022-2024/assets/109694118/7f3296b1-4534-4680-b363-5ab91435d4b7)
+
+Le **code indenté** ne s’exécute seulement si la `condition = True`
+
+
+
+***
+
+## Comparé des valeurs dans une structure conditionnelle
+
+voici les différents moyens de comparé des valeurs.
+
+### l'égalité
+
+* a == b | `a` **est égale** à `b`
+* a != b | `a` **est inégale** à `b`
+
+### La grandeur
+
+* a < b  | `a` **est plus petit** que `b`
+* a <= b | `a` **est plus petit ou égal** à `b`
+* a > b  | `a` **est plus grand** que `b`
+* a >= b | `a` **est plus grand ou égale** à `b`
+
+
+
+
+
+***
 
 ## - Exercice 1 - 
 ![condi-ex1](https://github.com/chamawel/Programmation-2022-2024/assets/109694118/2120771e-da16-4f0e-b7a4-bc29163a2a96)
