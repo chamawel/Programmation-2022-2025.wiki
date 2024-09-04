@@ -23,7 +23,7 @@ Une Variable peut prendre pour valeur:
 pour convertir une variable , on viendra envelopper notre variable dans une des fonctions suivante:
 * `int()` pour convertir en **entier**.
 * `float()` pour convertir en **réel**.
-* `chr()` pour convertir en **chaine de caractère**.
+* `str()` pour convertir en **chaine de caractère**.
   
 
 ***
