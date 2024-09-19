@@ -12,4 +12,5 @@ Pour **Modifier/sélectionner **un élément dans un tableaux, on utilise l'**in
 
 pour accéder à un élément, on devras spécifier l'index voulu:
 `liste[3] = 3`
+
 `print(liste[3])`
