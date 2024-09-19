@@ -18,7 +18,7 @@ pour accéder à un élément, on devras spécifier l'index voulu:
 
 `print(liste[3])`
 
-##Les suites de nombres:
+## Les suites de nombres:
 ***
 Quand L'on veut remplir une suite de nombres, on peut utiliser les formules de suite arithmétique:
 
