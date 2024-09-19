@@ -17,3 +17,11 @@ pour accéder à un élément, on devras spécifier l'index voulu:
 `liste[3] = 3`
 
 `print(liste[3])`
+
+##Les suites de nombres:
+***
+Quand L'on veut remplir une suite de nombres, on peut utiliser les formules de suite arithmétique:
+
+`t1 + (r * i)`
+
+`t1` est le **premier terme **de la liste, `r` est la **raison** et `i` est **l'index** de la liste
