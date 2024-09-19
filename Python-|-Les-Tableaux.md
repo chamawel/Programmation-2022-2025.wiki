@@ -5,7 +5,11 @@
 
 Pour créer un tableaux, on utilisera des `[]`:
 
-`table = []`
+`table = [valeur1,valeur2,...]`
+
+ou encore
+
+`table = [valeur] * n`
 
 ***
 ## L'index
