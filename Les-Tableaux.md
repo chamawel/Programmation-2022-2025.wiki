@@ -8,6 +8,7 @@ Pour créer un tableaux, on utilisera des `[]`:
 `table = []`
 
 ## L'index
+***
 Pour **Modifier/sélectionner **un élément dans un tableaux, on utilise l'**index**, Celui-ci est un `int` commençant de 0
 ![](https://www.programiz.com/sites/tutorial2program/files/list-index-python.png)
 
