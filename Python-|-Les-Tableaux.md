@@ -2,13 +2,14 @@
 ***
 
 ## Créer Un Tableau
-***
+
 Pour créer un tableaux, on utilisera des `[]`:
 
 `table = []`
 
-## L'index
 ***
+## L'index
+
 Pour **Modifier/sélectionner **un élément dans un tableaux, on utilise l'**index**, Celui-ci est un `int` commençant de 0
 ![](https://www.programiz.com/sites/tutorial2program/files/list-index-python.png)
 
@@ -17,11 +18,13 @@ pour accéder à un élément, on devras spécifier l'index voulu:
 `liste[3] = 3`
 
 `print(liste[3])`
-
-## Les suites de nombres:
 ***
+## Les suites de nombres:
+
 Quand L'on veut remplir une suite de nombres, on peut utiliser les formules de suite arithmétique:
 
 `t1 + (r * i)`
 
 `t1` est le **premier terme **de la liste, `r` est la **raison** et `i` est **l'index** de la liste
+
+***
