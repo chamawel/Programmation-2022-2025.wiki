@@ -4,8 +4,12 @@
 ## Créer Un Tableau
 ***
 Pour créer un tableaux, on utilisera des `[]`:
-`array = []`
+`table = []`
 
 ## L'index
-Pour **Modifier/selectionner **un élément dans un tableaux, on utilise l'**index**, Celui-ci est un `int` commençant de 0
+Pour **Modifier/sélectionner **un élément dans un tableaux, on utilise l'**index**, Celui-ci est un `int` commençant de 0
 ![](https://www.programiz.com/sites/tutorial2program/files/list-index-python.png)
+
+pour accéder à un élément, on devras spécifier l'index voulu:
+`liste[3] = 3`
+`print(liste[3])`
