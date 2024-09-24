@@ -31,4 +31,9 @@ Quand L'on veut remplir une suite de nombres, on peut utiliser les formules de s
 
 `t1` est le **premier terme **de la liste, `r` est la **raison** et `i` est **l'index** de la liste
 
+/!\ Quand on souhaite faire de même avec une liste a 2 dimension:
+
+`t1 + (i * r1) + (j * r2)`
+
+r1 es ta raison des lignes et r2 la raison des colonnes
 ***
